@@ -7,6 +7,10 @@ The Development Model of vendor Kernel: Linux/Android Kernel with various vendor
 |S805| Meson8b | Odroid-C0, C1, C1+ |3.10| No (>2019) | some | limited HW due to missing Mainline MALI 450| https://github.com/hardkernel | 
 |S905| GXBB | Odroid-C2 | 3.14 | No (>2019) | more | ... missing Mainline MALI 450| https://github.com/hardkernel |
 
+## Manufacturer Resources
+* Forum: https://forum.odroid.com/
+* Wiki: https://wiki.odroid.com/
+
 ## Manufacturer Distro:
 [Ubuntu 18.04 "LTS" with 3.10.107](https://wiki.odroid.com/odroid-c1/os_images/ubuntu/ubuntu)
 
