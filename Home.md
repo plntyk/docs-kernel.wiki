@@ -1,6 +1,6 @@
 Welcome to the docs-kernel wiki!
 
-# Amlogic
+# [Amlogic](Amlogic)
 * Vendor Sources: http://openlinux.amlogic.com/
 * Web: http://linux-meson.com/
 * Mail: http://lists.infradead.org/pipermail/linux-amlogic/
