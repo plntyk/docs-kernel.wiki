@@ -8,6 +8,8 @@ Welcome to the docs-kernel wiki!
 
 # [Raspberry](Raspberry)
 
+# [Qualcomm](Qualcomm)
+* Vendor Sources MSM: https://source.codeaurora.org/quic/qsdk/oss/kernel/linux-msm/
 
 # [Rockchip](Rockchip)
 * Vendor Sources: https://github.com/rockchip-linux/kernel/
